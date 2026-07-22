@@ -1,0 +1,29 @@
+USE assetnest;
+SET FOREIGN_KEY_CHECKS=0;
+TRUNCATE TABLE asset_history;
+TRUNCATE TABLE assets;
+TRUNCATE TABLE employees;
+SET FOREIGN_KEY_CHECKS=1;
+ALTER TABLE assets MODIFY COLUMN department VARCHAR(100);
+ALTER TABLE employees MODIFY COLUMN department VARCHAR(100);
+ALTER TABLE employees ADD COLUMN email VARCHAR(150);
+
+
+
+
+
+
+
+
+
+
+
+SET FOREIGN_KEY_CHECKS=0;
+
+TRUNCATE TABLE tokens;
+TRUNCATE TABLE asset_history;
+TRUNCATE TABLE assets;
+DELETE FROM users WHERE role = 'employee';
+TRUNCATE TABLE employees;
+
+SET FOREIGN_KEY_CHECKS=1;
