@@ -114,7 +114,7 @@ export default function ConcernManagement() {
                     <td><span className={`badge ${statusColor[t.status]}`}>{t.status}</span></td>
                     <td style={{ fontSize: 12 }} onClick={e => e.stopPropagation()}>
                       {t.image_path
-                        ? <a href={`http://localhost:5000${t.image_path}`} target="_blank" rel="noreferrer">View</a>
+                        ? <a href={`${process.env.REACT_APP_API_URL || 'http://localhost:5000'}${t.image_path}`} target="_blank" rel="noreferrer">View</a>
                         : <span style={{ color: 'var(--text-muted)' }}>—</span>}
                     </td>
                     <td style={{ fontSize: 12 }}>{new Date(t.created_at).toLocaleDateString('en-IN')}</td>

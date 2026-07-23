@@ -117,7 +117,7 @@ export default function AssetDetail() {
           <div className="card" style={{ textAlign: 'center' }}>
             <h3 style={{ fontSize: 15, marginBottom: 16 }}>Asset QR Code</h3>
             <div style={{ display: 'inline-block', padding: 16, background: '#fff', borderRadius: 8, border: '1px solid var(--border)' }}>
-              <QRCodeSVG value={`http://localhost:3000/assets/${id}`} size={140} />
+              <QRCodeSVG value={`${process.env.REACT_APP_FRONTEND_URL || 'http://localhost:3000'}/assets/${id}`} size={140} />
             </div>
             <p style={{ fontSize: 11, color: 'var(--text-muted)', marginTop: 10 }}>Scan to view asset details</p>
           </div>
