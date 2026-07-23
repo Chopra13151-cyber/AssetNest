@@ -205,3 +205,5 @@ INSERT IGNORE INTO branches (city_name) VALUES
 ('Noida'),('Delhi'),('Mumbai'),('Chennai'),('Bengaluru'),('Hyderabad'),
 ('Kolkata'),('Pune'),('Ahmedabad'),('Jaipur'),('Lucknow'),('Chandigarh'),
 ('Surat'),('Gurgaon'),('Bhopal'),('Kochi'),('Patna'),('HO');
+
+SELECT id, email, role FROM users;

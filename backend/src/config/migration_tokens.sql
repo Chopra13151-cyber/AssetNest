@@ -44,3 +44,7 @@ SELECT id, ticket_no, image_path FROM tokens ORDER BY id DESC LIMIT 1;
 -- Done! Every employee with an email can now log in with:
 -- Email: their email from the Excel sheet
 -- Password: 123456
+
+SHOW TABLES;
+
+SELECT id, email, role FROM users;
